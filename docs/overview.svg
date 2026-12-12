@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="292" viewBox="0 0 1080 292">
+<rect width="1080" height="292" fill="#10151b"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" fill="#eefaff">
+<text x="44" y="46">01　数据空间</text><text x="400" y="46">02　参数空间</text><text x="758" y="46">03　训练历史</text>
+<g stroke="#536070" stroke-width="1.5" fill="none"><path d="M56 75v141h231M767 75v141h238M330 143h28l-8-7m8 7-8 7M685 143h28l-8-7m8 7-8 7"/></g>
+<path d="M57 203L284 88" stroke="#57ebcc" stroke-width="4"/>
+<g fill="#b9ddff"><circle cx="92" cy="170" r="6"/><circle cx="133" cy="181" r="6"/><circle cx="155" cy="135" r="6"/><circle cx="197" cy="148" r="6"/><circle cx="225" cy="132" r="6"/><circle cx="250" cy="83" r="6"/></g>
+<g transform="translate(527 147) rotate(-17)" fill="none" stroke="#60c5fb" stroke-width="2">
+<ellipse rx="123" ry="64"/><ellipse rx="94" ry="49"/><ellipse rx="66" ry="34"/><ellipse rx="36" ry="18"/></g>
+<g fill="none" stroke="#ffb05b" stroke-width="4"><path d="M412 123L453 122 484 131 506 139 520 144"/><path d="M768 82Q805 161 849 178T997 199"/></g>
+<g fill="#ffb05b"><circle cx="520" cy="144" r="7"/><circle cx="997" cy="199" r="7"/></g>
+<g fill="#afbeca" font-size="17"><text x="44" y="263">一条线：ŷ = wx + b</text><text x="400" y="263">一个点：(w, b)</text><text x="758" y="263">一个值：J(w, b)</text></g></g></svg>
