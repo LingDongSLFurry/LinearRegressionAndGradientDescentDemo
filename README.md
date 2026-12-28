@@ -6,11 +6,13 @@
 
 ![第 8 步的三维损失曲面、拟合直线和误差曲线，当前 MSE 为 3.0568](docs/desktop.png)
 
-> **获取程序**　当前仓库收录了需求设计与运行截图。可运行的 `GradLab.html` 和源码随小组项目材料包提供，尚未合入 `main`。
+**[在线运行演示器](https://lingdongslfurry.github.io/LinearRegressionAndGradientDescentDemo/GradLab.html)** · [下载可离线运行的 HTML](https://github.com/LingDongSLFurry/LinearRegressionAndGradientDescentDemo/raw/refs/heads/main/GradLab.html)
+
+在浏览器中打开在线版即可调节学习率、逐步回放和导出迭代记录。使用投影仪时，可以按 `F11` 切换全屏。
 
 ## 离线运行
 
-1. 解压项目材料包，进入 `GradLab` 文件夹，使用新版 Edge、Chrome 或 Firefox 打开 `GradLab.html`。无需安装依赖或连接网络。
+1. 下载上方的单文件，或在本地仓库拉取最新 `main`，用新版 Edge、Chrome 或 Firefox 打开根目录的 [GradLab.html](GradLab.html)。程序包含运行所需的脚本和图标，无需安装依赖。
 2. 打开后画面停在第 8 步。点击左下角的回转箭头回到第 0 步，再点击播放，或用“上一步”和“下一步”逐帧对照。
 3. 拖动曲面旋转视角，切换到“等高线”观察橙色轨迹如何接近青绿色圆环标出的最优解。勾选“残差”，查看每个样本与直线之间的竖直距离。
 4. 打开“迭代记录”，点击步号回看，也可以导出从第 0 步到当前步的 CSV 文件。
@@ -47,9 +49,25 @@ $$
 
 这组样本没有完全落在同一条直线上，因此即使接近最优解，MSE 也大于零。更换数据后，适合的学习率也会改变。
 
-## 从源码构建
+## 在本地更新演示器
 
-仅在需要修改代码或运行测试时执行这一步。安装 Node.js 20 或更高版本及 npm，在源码包中包含 `package.json` 和 `package-lock.json` 的目录打开终端。首次下载依赖需要联网。
+首次使用时，在终端中克隆仓库。
+
+```bash
+git clone https://github.com/LingDongSLFurry/LinearRegressionAndGradientDescentDemo.git
+cd LinearRegressionAndGradientDescentDemo
+```
+
+已克隆仓库的同学在项目目录运行以下命令，再打开 `GradLab.html`。
+
+```bash
+git switch main
+git pull --ff-only origin main
+```
+
+## 从独立的源码包构建
+
+仓库提供已构建的单文件。若要修改或测试模块，请使用小组项目材料中的源码包。安装 Node.js 20 或更高版本及 npm，在源码包中包含 `package.json` 和 `package-lock.json` 的目录打开终端。首次下载依赖需要联网。
 
 ```bash
 npm ci
